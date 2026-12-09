@@ -42,6 +42,24 @@ page_gen:
     filter_condition: "record['category_id'] == 'automotive-parts'"
     lang: ua
 
+  - data: stl-models
+    template: model-project
+    name: name
+    dir: "models/holidays"
+    extension: "html"
+    index_files: true
+    filter_condition: "record['name'] == 'new-year'"
+    lang: en
+
+  - data: stl-models
+    template: model-project
+    name: name
+    dir: "ua/models/holidays"
+    extension: "html"
+    index_files: true
+    filter_condition: "record['name'] == 'new-year'"
+    lang: ua
+
 jekyll-minifier:
   compress_html: true
   compress_css: true

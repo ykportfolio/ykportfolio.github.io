@@ -32,3 +32,45 @@
       - "Петля підлокітника на Chery Tiggo T11 - ліва"
       - "Петля підлокітника на Chery Tiggo T11 - права"
 
+- name: new-year
+  category_id: holidays
+  category: holidays
+  title_category: "Accessories & Presents for Holidays"
+  description_category: "Download free STL models of original New Year and Christmas ornaments for 3D printing."
+  title_category_ua: "Новорічні та різдвяні прикраси"
+  description_category_ua: "Завантажуйте безкоштовні STL-моделі авторських новорічних і різдвяних прикрас для 3D-друку"
+  images:
+    - title-img_1_0.webp
+    - title-img_1_1.webp
+    - title-img_1_2.webp
+    - title-img_1_3.webp
+  en:
+    title: "New Year & Christmas Ornaments"
+    description: "Original New Year and Christmas ornaments | Free 3D Models"
+    description_img:
+      - "Original New Year and Christmas ornaments for 3D printing"
+      - "Christmas tree decorations and festive ornaments"
+      - "Decorative New Year ornaments in a unique design"
+      - "3D printable Christmas decorations for your holiday tree"
+    download_url: [NewYear2027ToyCollection.stl]
+    tags: ["NewYearOrnaments", "ChristmasDecorations", "ChristmasOrnaments", "3DPrinting", "HolidayDecor"]
+    alt:
+      - "Collection of original New Year and Christmas ornaments for 3D printing"
+      - "Christmas tree ornaments with festive designs - 3D printable decorations"
+      - "Decorative New Year ornaments from a collection of free STL models"
+      - "Christmas and New Year tree decorations - original 3D printed designs"
+  ua:
+    title: "Новорічні та різдвяні прикраси"
+    description: "Авторські новорічні та різдвяні прикраси | Безкоштовні 3D-моделі"
+    description_img:
+      - "Колекція авторських новорічних та різдвяних прикрас для 3D-друку"
+      - "Оригінальні ялинкові іграшки з новорічним дизайном"
+      - "Декоративні прикраси для новорічної ялинки"
+      - "Різдвяні та новорічні прикраси, створені для 3D-друку"
+    download_url: [NewYear2027ToyCollection.stl]
+    tags: ["Новорічні прикраси", "Різдвяні прикраси", "Іграшки на ялинку", "3D друк", "Новорічний декор"]
+    alt:
+      - "Колекція авторських новорічних та різдвяних прикрас для 3D-друку"
+      - "Ялинкові іграшки з оригінальним новорічним дизайном"
+      - "Декоративні новорічні прикраси для ялинки"
+      - "Різдвяні та новорічні іграшки для 3D-друку"

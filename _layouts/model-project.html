@@ -38,17 +38,17 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
   <meta name="description" content="{{ content.description }}">
   
   {% if page.lang == "ua" %}
-    <link rel="alternate" hreflang="uk" href="{{ site.url }}{{ site.baseurl }}{{ page.url }}" />
-    <link rel="alternate" hreflang="en" href="{{ site.url }}{{ site.baseurl }}{{ page.url | remove_first: '/ua' }}" />
+    <link rel="alternate" hreflang="uk" href="{{ site.url }}{{ site.baseurl }}{{ page.url }}" >
+    <link rel="alternate" hreflang="en" href="{{ site.url }}{{ site.baseurl }}{{ page.url | remove_first: '/ua' }}" >
   {% elsif page.lang == "en" %}
-    <link rel="alternate" hreflang="en" href="{{ site.url }}{{ site.baseurl }}{{ page.url }}" />
-    <link rel="alternate" hreflang="uk" href="{{ site.url }}{{ site.baseurl }}/ua{{ page.url }}" />
+    <link rel="alternate" hreflang="en" href="{{ site.url }}{{ site.baseurl }}{{ page.url }}" >
+    <link rel="alternate" hreflang="uk" href="{{ site.url }}{{ site.baseurl }}/ua{{ page.url }}" >
   {% endif %}
  
   {% if page.url == "/" and page.lang == "en" %}
-    <link rel="alternate" hreflang="uk" href="{{ site.url }}{{ site.baseurl }}/ua/" />
+    <link rel="alternate" hreflang="uk" href="{{ site.url }}{{ site.baseurl }}/ua/" >
   {% elsif page.url == "/ua/" and page.lang == "ua" %}
-    <link rel="alternate" hreflang="en" href="{{ site.url }}{{ site.baseurl }}/" />
+    <link rel="alternate" hreflang="en" href="{{ site.url }}{{ site.baseurl }}/" >
   {% endif %}
 
   <link rel="stylesheet" href="{{ '/assets/css/main.css' | relative_url }}">

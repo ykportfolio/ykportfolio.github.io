@@ -1,6 +1,6 @@
 ---
 layout: categories
-title: AR/VR Visualization
+title: AR/VR Візуалізації
 permalink: /ua/gallery/arvr/
 lang: ua
 slug: arvr

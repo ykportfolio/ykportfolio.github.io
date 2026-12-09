@@ -1,6 +1,6 @@
 ---
 layout: about
-title: About
+title: Про Weband3D
 permalink: /ua/about/
 lang: ua
 slug: about
