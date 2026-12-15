@@ -1,3 +1,47 @@
+- name: chevrolet-malibu
+  category_id: automotive-parts
+  category: automotive-parts
+  title_category: "Automotive Parts & Accessories"
+  description_category: "Download free STL-models for 3D-printing"
+  title_category_ua: "Автодеталі та аксесуари"
+  description_category_ua: "Завантажуйте безкоштовні моделі для 3D-друку"
+  images:
+    - title-img_1_0.webp
+    - title-img_1_1.webp
+    - title-img_1_2.webp
+    - title-img_1_3.webp
+  en:
+    title: "Chevrolet Malibu Custom Keychain"
+    description: "Custom Chevrolet Malibu Keychain | Personalized 3D-Printed Keyring with NFC Tag"
+    description_img:
+      - "Chevrolet Malibu Custom Keychain – Design Variations, Color Options and Built-in NFC Tag"
+      - "Chevrolet Malibu Keychain – Car Model Design"
+      - "Chevrolet Malibu Keychain – Personalized Design"
+      - "Chevrolet Malibu Keychain – Custom License Plate"
+    download_url:
+      - "ChevroletMalibu-WEBand3D.stl"
+    tags: ["Chevrolet Malibu", "Car Keychain", "Custom Keychain", "3D Printed", "NFC Tag", "Personalized Gift"]
+    alt:
+      - "Chevrolet Malibu 3D-Printed Keychain – Multiple Design and Color Variations with Built-in NFC Tag"
+      - "Chevrolet Malibu Keychain Featuring a Car Model"
+      - "Personalized Chevrolet Malibu Keychain with Custom Details"
+      - "Chevrolet Malibu Keychain with Custom Vehicle License Plate"
+  ua:
+    title: "Персоналізований брелок Chevrolet Malibu"
+    description: "Брелок Chevrolet Malibu | Індивідуальний дизайн, 3D-друк та вбудований NFC-тег"
+    description_img:
+      - "Брелок Chevrolet Malibu – різні варіанти оформлення, кольори та вбудований NFC-тег"
+      - "Брелок Chevrolet Malibu – зображення моделі автомобіля"
+      - "Персоналізований брелок Chevrolet Malibu – індивідуальне оформлення"
+      - "Брелок Chevrolet Malibu – персоналізація державним номерним знаком"
+    tags: ["Chevrolet Malibu", "Шевроле Малібу", "Брелок авто", "Автомобільний брелок", "3D-друк", "NFC-тег", "Персоналізація"]
+    alt:
+      - "3D-друкований брелок Chevrolet Malibu у різних кольорах і варіантах оформлення з вбудованим NFC-тегом"
+      - "Брелок Chevrolet Malibu із зображенням моделі автомобіля"
+      - "Персоналізований брелок Chevrolet Malibu з індивідуальним оформленням"
+      - "Брелок Chevrolet Malibu з індивідуальним державним номерним знаком"
+      
+      
 - name: chery-tiggo
   category_id: automotive-parts
   category: automotive-parts
