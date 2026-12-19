@@ -1,3 +1,36 @@
+- name: subaru-forester
+  category_id: automotive-parts
+  category: automotive-parts
+  title_category: "Automotive Parts & Accessories"
+  description_category: "Download free STL-models for 3D-printing"
+  title_category_ua: "Автодеталі та аксесуари"
+  description_category_ua: "Завантажуйте безкоштовні моделі для 3D-друку"
+  images:
+    - title-img_1_0.webp
+    - title-img_1_1.webp
+  en:
+    title: "Subaru Forester Custom Keychain"
+    description: "Personalized Subaru Forester Keychain | Custom 3D-Printed Car Keyring"
+    description_img:
+      - "Subaru Forester Custom Keychains – Various Design Options"
+      - "Personalized Subaru Forester Keychains – Custom Colors and Text"
+    download_url:
+      - "SubaruForester-Weband3D.stl"
+    tags: ["Subaru Forester", "Subaru Keychain", "Car Keychain", "Custom Keychain", "3D Printed", "Personalized Gift"]
+    alt:
+      - "Custom 3D-Printed Subaru Forester Keychains in Various Designs"
+      - "Personalized Subaru Forester Keychains with Custom Colors and Text"
+  ua:
+    title: "Персоналізований брелок Subaru Forester"
+    description: "Індивідуальний брелок Subaru Forester | Персоналізація та 3D-друк"
+    description_img:
+      - "Брелоки Subaru Forester – різноманітні варіанти оформлення"
+      - "Персоналізовані брелоки Subaru Forester – індивідуальні кольори та написи"
+    tags: ["Subaru Forester", "Субару Форестер", "Брелок Subaru", "Автомобільний брелок", "3D-друк", "Персоналізація"]
+    alt:
+      - "Брелоки Subaru Forester, надруковані на 3D-принтері, у різних варіантах дизайну"
+      - "Персоналізовані брелоки Subaru Forester з індивідуальними кольорами та написами"
+
 - name: chevrolet-malibu
   category_id: automotive-parts
   category: automotive-parts
