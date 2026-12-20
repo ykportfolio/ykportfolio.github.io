@@ -8,28 +8,33 @@
   images:
     - title-img_1_0.webp
     - title-img_1_1.webp
+    - title-img_1_2.webp
   en:
-    title: "Subaru Forester Custom Keychain"
-    description: "Personalized Subaru Forester Keychain | Custom 3D-Printed Car Keyring"
+    title: "Subaru Forester NFC Keychain"
+    description: "Personalized Subaru Forester NFC Keychain"
     description_img:
-      - "Subaru Forester Custom Keychains – Various Design Options"
+      - "Subaru Forester NFC Keychains – Various Design Options"
       - "Personalized Subaru Forester Keychains – Custom Colors and Text"
+      - "Subaru Forester NFC Keychain"
     download_url:
       - "SubaruForester-Weband3D.stl"
-    tags: ["Subaru Forester", "Subaru Keychain", "Car Keychain", "Custom Keychain", "3D Printed", "Personalized Gift"]
+    tags: ["Subaru Forester", "Subaru Keychain", "NFC Keychain", "Car Keychain", "Custom Keychain", "3D Printed", "Personalized Gift"]
     alt:
       - "Custom 3D-Printed Subaru Forester Keychains in Various Designs"
       - "Personalized Subaru Forester Keychains with Custom Colors and Text"
+      - "Subaru Forester NFC Keychain"
   ua:
     title: "Персоналізований брелок Subaru Forester"
     description: "Індивідуальний брелок Subaru Forester | Персоналізація та 3D-друк"
     description_img:
       - "Брелоки Subaru Forester – різноманітні варіанти оформлення"
       - "Персоналізовані брелоки Subaru Forester – індивідуальні кольори та написи"
+      - "NFC Брелок Субару Форестер"
     tags: ["Subaru Forester", "Субару Форестер", "Брелок Subaru", "Автомобільний брелок", "3D-друк", "Персоналізація"]
     alt:
       - "Брелоки Subaru Forester, надруковані на 3D-принтері, у різних варіантах дизайну"
       - "Персоналізовані брелоки Subaru Forester з індивідуальними кольорами та написами"
+      - "NFC Брелок Субару Форестер"
 
 - name: chevrolet-malibu
   category_id: automotive-parts
@@ -43,6 +48,7 @@
     - title-img_1_1.webp
     - title-img_1_2.webp
     - title-img_1_3.webp
+    - title-img_1_4.webp
   en:
     title: "Chevrolet Malibu Custom Keychain"
     description: "Custom Chevrolet Malibu Keychain | Personalized 3D-Printed Keyring with NFC Tag"
@@ -50,7 +56,8 @@
       - "Chevrolet Malibu Custom Keychain – Design Variations, Color Options and Built-in NFC Tag"
       - "Chevrolet Malibu Keychain – Car Model Design"
       - "Chevrolet Malibu Keychain – Personalized Design"
-      - "Chevrolet Malibu Keychain – Custom License Plate"
+      - "Chevrolet Malibu Keychain - Custom Vehicle License Plate"
+      - "Chevrolet Malibu NFC Keychain"
     download_url:
       - "ChevroletMalibu-WEBand3D.stl"
     tags: ["Chevrolet Malibu", "Car Keychain", "Custom Keychain", "3D Printed", "NFC Tag", "Personalized Gift"]
@@ -64,15 +71,17 @@
     description: "Брелок Chevrolet Malibu | Індивідуальний дизайн, 3D-друк та вбудований NFC-тег"
     description_img:
       - "Брелок Chevrolet Malibu – різні варіанти оформлення, кольори та вбудований NFC-тег"
-      - "Брелок Chevrolet Malibu – зображення моделі автомобіля"
+      - "Брелок Шевроле Малібу – зображення моделі автомобіля"
       - "Персоналізований брелок Chevrolet Malibu – індивідуальне оформлення"
       - "Брелок Chevrolet Malibu – персоналізація державним номерним знаком"
+      - "NFC Брелок Шевроле Малібу"
     tags: ["Chevrolet Malibu", "Шевроле Малібу", "Брелок авто", "Автомобільний брелок", "3D-друк", "NFC-тег", "Персоналізація"]
     alt:
       - "3D-друкований брелок Chevrolet Malibu у різних кольорах і варіантах оформлення з вбудованим NFC-тегом"
       - "Брелок Chevrolet Malibu із зображенням моделі автомобіля"
       - "Персоналізований брелок Chevrolet Malibu з індивідуальним оформленням"
       - "Брелок Chevrolet Malibu з індивідуальним державним номерним знаком"
+      - "NFC Брелок Шевроле Малібу"
       
       
 - name: chery-tiggo
