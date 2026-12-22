@@ -36,6 +36,47 @@
       - "Персоналізовані брелоки Subaru Forester з індивідуальними кольорами та написами"
       - "NFC Брелок Субару Форестер"
 
+
+- name: chevrolet-malibu-8
+  category_id: automotive-parts
+  category: automotive-parts
+  title_category: "Automotive Parts & Accessories"
+  description_category: "Download free STL-models for 3D-printing"
+  title_category_ua: "Автодеталі та аксесуари"
+  description_category_ua: "Завантажуйте безкоштовні моделі для 3D-друку"
+  images:
+    - title-img_1_0.webp
+    - title-img_1_1.webp
+    - title-img_1_2.webp
+  en:
+    title: "Chevrolet Malibu 8 Custom Keychain"
+    description: "Chevrolet Malibu 8 Keychain | Custom 3D-Printed Car Keyring in Black or White"
+    description_img:
+      - "Chevrolet Malibu 8 Keychain – Black 3D-Printed Design"
+      - "Chevrolet Malibu 8 Keychain – White 3D-Printed Design"
+      - "Chevrolet Malibu 8 Keychain – Internal Structure, Cross-Section and Dimensions"
+    download_url:
+      - "ChevroletMalibu8-WEBand3D.stl"
+    tags: ["Chevrolet Malibu 8", "Chevrolet Malibu VIII", "Car Keychain", "Custom Keychain", "3D Printed", "Automotive Accessory", "Personalized Gift"]
+    alt:
+      - "Black Chevrolet Malibu 8 3D-Printed Car Keychain"
+      - "White Chevrolet Malibu 8 3D-Printed Car Keychain"
+      - "Chevrolet Malibu 8 Keychain Cross-Section Showing Internal Structure and Dimensions"
+
+  ua:
+    title: "Брелок Chevrolet Malibu 8"
+    description: "Автомобільний брелок Chevrolet Malibu 8 | Індивідуальний дизайн та 3D-друк у чорному або білому кольорі"
+    description_img:
+      - "Брелок Chevrolet Malibu 8 – чорний варіант 3D-друку"
+      - "Брелок Chevrolet Malibu 8 – білий варіант 3D-друку"
+      - "Брелок Chevrolet Malibu 8 – внутрішня конструкція, розріз та габаритні розміри"
+    tags: ["Chevrolet Malibu 8", "Chevrolet Malibu VIII", "Шевроле Малібу 8", "Брелок авто", "Автомобільний брелок", "3D-друк", "Автоаксесуари"]
+    alt:
+      - "Чорний 3D-друкований автомобільний брелок Chevrolet Malibu 8"
+      - "Білий 3D-друкований автомобільний брелок Chevrolet Malibu 8"
+      - "Брелок Chevrolet Malibu 8 у розрізі з демонстрацією внутрішньої конструкції та габаритних розмірів"
+
+
 - name: chevrolet-malibu
   category_id: automotive-parts
   category: automotive-parts
