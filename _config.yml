@@ -60,6 +60,24 @@ page_gen:
     filter_condition: "record['name'] == 'new-year'"
     lang: ua
 
+  - data: stl-models
+    template: model-project
+    name: name
+    dir: "models/useful-for-home"
+    extension: "html"
+    index_files: true
+    filter_condition: "record['name'] == 'filter-drain-tray'"
+    lang: en
+
+  - data: stl-models
+    template: model-project
+    name: name
+    dir: "ua/models/useful-for-home"
+    extension: "html"
+    index_files: true
+    filter_condition: "record['name'] == 'filter-drain-tray'"
+    lang: ua
+
 jekyll-minifier:
   compress_html: true
   compress_css: true

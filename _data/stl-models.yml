@@ -1,3 +1,37 @@
+- name: filter-drain-tray
+  category_id: useful-for-home
+  category: useful-for-home
+  title_category: "Useful for Home"
+  description_category: "Download practical and useful STL models for everyday home needs"
+  title_category_ua: "Корисне для дому"
+  description_category_ua: "Завантажуйте практичні 3D-моделі для дому та повсякденного використання"
+  images:
+    - title-img_1_0.webp
+    - title-img_1_1.webp
+  en:
+    title: "Filter Drain Tray – Water Filter Drain Box"
+    description: "3D-Printable Filter Drain Tray | Water Collection Box with Hose Outlet for Water Filtration Systems"
+    description_img:
+      - "Filter Drain Tray – Collecting Dripping Water from Water Filters and Directing It into the Drain"
+      - "Filter Drain Tray – 3D Model Dimensions and Mounting Details"
+    download_url:
+      - "FilterDrainTray-WEBand3D.stl"
+    tags: ["Filter Drain Tray", "Water Filter Drain", "Drip Collection Tray", "Water Filter Accessory", "Drainage Box", "Plumbing Accessory", "Water Drain Tray", "Leak Collection", "Condensation Drain", "3D Printable", "STL Model", "Home Utility", "Water Filtration"]
+    alt:
+      - "Wall-mounted Filter Drain Tray collecting dripping water from water filters and directing it through a hose into a floor drain"
+      - "Filter Drain Tray 3D model with dimensions, mounting brackets and hose outlet"
+
+  ua:
+    title: "Filter Drain Tray – Піддон для збору та відведення води"
+    description: "3D-модель дренажного піддона для фільтрів води | Збір крапель та відведення води через шланг у каналізацію"
+    description_img:
+      - "Filter Drain Tray – піддон для збору води, що скапує з фільтрів і труб, з відведенням у каналізацію"
+      - "Filter Drain Tray – габаритні розміри 3D-моделі, кріплення та вихід для шланга"
+    tags: ["Filter Drain Tray", "Піддон для фільтрів", "Збір води", "Відведення води", "Дренажний піддон", "Фільтр для води", "Сантехнічний аксесуар", "Злив води", "Конденсат", "3D-друк", "STL модель", "Корисне для дому", "Водоочищення"]
+    alt:
+      - "Настінний піддон Filter Drain Tray для збору води з фільтрів та відведення її шлангом у каналізаційний злив"
+      - "3D-модель Filter Drain Tray з габаритними розмірами, кріпленнями та вихідним отвором для шланга"
+
 - name: subaru-forester
   category_id: automotive-parts
   category: automotive-parts
